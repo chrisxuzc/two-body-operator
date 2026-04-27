@@ -1,0 +1,43 @@
+# macOS / editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# CMake / build products
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+compile_commands.json
+*.o
+*.a
+*.so
+*.dylib
+*.dSYM/
+
+# Project runtime outputs
+result/
+results/
+output/
+logs/
+log/
+temp/
+tmp/
+work*/
+test*/
+
+# Generated / packed data
+*.gz
+*.zip
+*.tar
+*.tar.gz
+
+# Python helper caches
+__pycache__/
+*.pyc
+.cache/
+
